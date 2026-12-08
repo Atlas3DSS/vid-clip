@@ -76,3 +76,7 @@ uv pip install --python /home/orwel/dev_genius/vid_clip_ai/.tts-venv/bin/python 
 Set `VID_CLIP_ASR_PYTHON` or `VID_CLIP_TTS_PYTHON` before starting the app to use different WSL environments.
 
 The text translation stage defaults to the local Qwen3.5-9B Q8 model and the CUDA llama.cpp server. It translates one source segment per request to prevent cross-segment drift. Local Qwen3.8-27B Q4 then reviews every pair and replaces mismatched or incomplete translations. Set `VID_CLIP_TRANSLATOR_MODEL`, `VID_CLIP_TRANSLATOR_FALLBACK_MODEL`, `VID_CLIP_TRANSLATOR_SERVER`, or `VID_CLIP_TRANSLATOR_LIBRARY_PATH` in WSL to use different local paths.
+
+---
+
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
